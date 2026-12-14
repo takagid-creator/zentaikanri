@@ -1,0 +1,16 @@
+{
+  "name": "全体用工程・請求台帳",
+  "short_name": "工程台帳",
+  "description": "全員の案件の見積・工程・請求を閲覧する台帳アプリ（閲覧専用）",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0F2747",
+  "background_color": "#F3F6FA",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
